@@ -15,6 +15,9 @@ function App() {
     .then((response) => {
       setJokes(response.data)
     })
+    .catch((error) => {
+      console.log(error)
+    })
   })
 
   return (
