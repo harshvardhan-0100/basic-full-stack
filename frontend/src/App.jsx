@@ -20,6 +20,14 @@ function App() {
     })
   })
 
+/* quick example of .then() and .catch()
+
+  fetchUser()
+    .then((user) => fetchOrders(user.id))
+    .then((orders) => console.log("Orders:", orders))
+    .catch((err) => console.error("Something failed:", err))
+*/
+
   return (
     <>
       <h1>Bring it on.</h1> 
