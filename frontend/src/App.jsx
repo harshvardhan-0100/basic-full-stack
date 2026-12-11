@@ -9,6 +9,10 @@ function App() {
   // const [count, setCount] = useState(0)
   const [jokes, setJokes] = useState([])
 
+  useEffect(() => {
+    
+  })
+
   return (
     <>
       {/* <section id="center">
