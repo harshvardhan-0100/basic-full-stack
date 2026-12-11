@@ -35,6 +35,17 @@ function App() {
 
       <section id="next-steps">
         <h1>Bring it on.</h1> 
+
+        <p>JOKES: {jokes.length}</p>
+
+        {
+          jokes.map((joke, index) => {
+            <div key={joke.id}>
+              <h3>{joke.title}</h3>
+              <p>{joke.content}</p>
+            </div>
+          })
+        }
       </section>
 
       <div className="ticks"></div>
