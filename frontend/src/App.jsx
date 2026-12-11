@@ -3,6 +3,7 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import axios from 'axios'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -31,9 +32,9 @@ function App() {
         </button>
       </section> */}
 
-      <div className="ticks"></div>
+      {/* <div className="ticks"></div>
 
-      <section id="next-steps">
+      <section id="next-steps"> */}
         <h1>Bring it on.</h1> 
 
         <p>JOKES: {jokes.length}</p>
@@ -46,10 +47,10 @@ function App() {
             </div>
           })
         }
-      </section>
+      {/* </section>
 
       <div className="ticks"></div>
-      <section id="spacer"></section>
+      <section id="spacer"></section> */}
     </>
   )
 }
