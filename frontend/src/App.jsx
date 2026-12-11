@@ -25,7 +25,7 @@ function App() {
 
         {
           jokes.map((joke, index) => {
-            <div key={joke.id} className="joke-card">
+            <div key={joke.id}>
               <h3>{joke.title}</h3>
               <p>{joke.content}</p>
             </div>
