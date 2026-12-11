@@ -21,7 +21,7 @@ function App() {
     <>
       <h1>Bring it on.</h1> 
 
-      {/* <p>JOKES: {jokes.length}</p>
+      <p>JOKES: {jokes.length}</p>
 
         {
           jokes.map((joke, index) => {
@@ -30,7 +30,7 @@ function App() {
               <p>{joke.content}</p>
             </div>
           })
-        } */}
+        }
     </>
 
         
